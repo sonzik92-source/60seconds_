@@ -1,0 +1,40 @@
+body { background: #000; color: #fff; font-family: sans-serif; margin: 0; overflow: hidden; touch-action: none; }
+.hidden { display: none !important; }
+.screen { width: 100vw; height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+
+canvas { background: #1a252f; border: 2px solid #444; width: 500px; height: 350px; max-width: 98vw; }
+
+.bunker-container { 
+    position: relative; 
+    width: 500px; 
+    height: 350px; 
+    max-width: 100vw; 
+    background: #221a10; 
+    border: 4px solid #333; 
+    overflow: hidden; 
+}
+.layer { position: absolute; width: 100%; height: 100%; top: 0; left: 0; }
+.char-img { height: 130px; bottom: 85px; position: absolute; z-index: 5; }
+#char-main { left: 195px; } 
+#char-leon { left: 25px; } 
+#char-adir { right: 25px; }
+
+.bunker-ui { position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.9); padding: 5px; z-index: 100; box-sizing: border-box; }
+.stats-bar { font-size: 1.1rem; text-align: center; margin-bottom: 5px; letter-spacing: 5px; }
+.ui-buttons { display: flex; gap: 5px; }
+
+.journal-paper { background: #e6d5b8; color: #222; padding: 15px; width: 85%; height: 80%; border: 4px solid #8b4513; overflow-y: auto; position: relative; z-index: 200; }
+.char-card { background: rgba(0,0,0,0.05); margin-bottom: 10px; padding: 10px; border-bottom: 1px solid #8b4513; }
+.char-card button { padding: 15px 20px; margin: 5px; font-size: 1.3rem; touch-action: manipulation; }
+
+.next-day-btn, .journal-btn, .close-btn { padding: 15px; flex: 1; font-weight: bold; font-size: 1rem; touch-action: manipulation; }
+.next-day-btn:not(.locked) { background: #27ae60; color: white; border: none; }
+
+#mobile-controls { position: absolute; bottom: 15px; width: 100%; display: flex; justify-content: space-between; padding: 0 20px; box-sizing: border-box; pointer-events: none; z-index: 1000; }
+#joystick-zone { width: 90px; height: 90px; background: rgba(255,255,255,0.2); border-radius: 50%; pointer-events: auto; position: relative; }
+#joystick-stick { width: 36px; height: 36px; background: #fff; border-radius: 50%; position: absolute; top: 27px; left: 27px; }
+#mobile-action-btn { width: 85px; height: 85px; background: #e67e22; border-radius: 50%; color: white; pointer-events: auto; border: 4px solid #d35400; font-weight: bold; }
+
+#event-window { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.85); z-index: 300; display: flex; align-items: center; justify-content: center; padding: 20px; box-sizing: border-box; }
+.event-box { background: #333; padding: 15px; border: 2px solid white; text-align: center; width: 100%; }
+#event-actions button { padding: 15px; margin: 5px; width: 80%; font-size: 1.1rem; }

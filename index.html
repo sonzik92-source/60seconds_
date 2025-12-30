@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>60 Секунд: Хрущевка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-menu" class="screen">
+        <h1>60 СЕКУНД</h1>
+        <button class="action-btn" onclick="startGame()">НАЧАТЬ</button>
+    </div>
+
+    <div id="ui-scavenge" class="screen hidden">
+        <div class="top-bar">
+            <div>⏰ <span id="timer">60</span></div>
+            <div>🎒 <span id="items-in-hand">0</span>/4</div>
+        </div>
+        <canvas id="gameCanvas"></canvas>
+        <div id="mobile-controls">
+            <div id="joystick-zone"><div id="joystick-stick"></div></div>
+            <button id="mobile-action-btn">ВЗЯТЬ</button>
+        </div>
+    </div>
+
+    <div id="ui-bunker" class="screen hidden">
+        <div class="bunker-container">
+            <img src="bunker.png" class="layer bunker-bg">
+            <img src="char_normal.png" id="char-main" class="layer char-img">
+            <img src="char_leon.png" id="char-leon" class="layer char-img hidden">
+            <img src="char_adir.png" id="char-adir" class="layer char-img hidden">
+
+            <div class="bunker-ui">
+                <div class="stats-bar">
+                    🥫<span id="inv-food">0</span> 💧<span id="inv-water">0</span> 💊<span id="inv-med">0</span> 👞<span id="inv-boots">0</span>
+                </div>
+                <div class="ui-buttons">
+                    <button class="journal-btn" id="btn-open-journal">📖 ЖУРНАЛ</button>
+                    <button id="next-day-btn" class="next-day-btn locked" disabled>ДЕНЬ 1</button>
+                </div>
+            </div>
+
+            <div id="journal-overlay" class="hidden">
+                <div class="journal-paper">
+                    <div id="journal-stats"></div>
+                    <hr>
+                    <div id="journal-log"></div>
+                    <button class="close-btn" id="btn-close-journal">ЗАКРЫТЬ</button>
+                </div>
+            </div>
+
+            <div id="event-window" class="hidden">
+                <div class="event-box">
+                    <h3 id="event-name"></h3>
+                    <p id="event-msg"></p>
+                    <div id="event-actions"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
